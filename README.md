@@ -1,7 +1,8 @@
 # One Packet, One Genius Upgrade
 
-[![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/competition/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![make.fun competition](https://img.shields.io/badge/make.fun-u--bryanphan--one--packet--one--genius--upgrade--81ecf7d8-blue)](https://make.fun/competition/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/ifulchina-ops/one-packet-genius-upgrade-20261208/rank.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/ifulchina-ops/one-packet-genius-upgrade-20261208/reward.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
 One packet, one genius upgrade: ship the smallest change that makes the next packet unnecessary.
 
